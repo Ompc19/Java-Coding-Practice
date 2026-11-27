@@ -40,6 +40,12 @@ public class TypeCasting {
                 double l = k*2.0;
                 System.out.println(l);
 
+        /* Compound Assignment Trick
+           += does implicit casting internally
+        */
+                byte o = 10;
+                o += 5;
+                System.out.println(o);
 
     }
 }
